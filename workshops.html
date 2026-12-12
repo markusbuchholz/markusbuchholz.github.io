@@ -254,6 +254,15 @@
             header nav a:hover:not(.active) {
             background-color: rgba(0, 115, 230, 0.12);
         }
+        @media (min-width: 769px) {
+            .research.wide-image .research-text {
+                flex: 1 1 52%;
+            }
+            .research.wide-image .research-image {
+                flex: 1 1 48%;
+                margin-left: 25px;
+            }
+        }
         @media (max-width: 768px) {
             .research {
                 flex-direction: column;
@@ -301,6 +310,31 @@
         <div class="title">Events</div>
         <div class="interests">
             I organize and co-organize <strong>international workshops</strong> that bring together simulation, benchmarking, and autonomy research for maritime and underwater robotics. These events are part of my broader effort to make high-quality marine robotics simulation <strong>open, reproducible, and useful</strong> to both academia and industry.
+        </div>
+
+        <!-- Winter Simulation Conference 2026 -->
+        <div class="research wide-image" id="research-wsc2026">
+            <div class="research-text">
+                <h2>Winter Simulation Conference 2026 - Simulation-Grounded Agentic AI for Military Course of Action Development</h2>
+                <p class="meta">
+                    <strong>WSC 2026</strong> &nbsp;|&nbsp; December 6-9, 2026 &nbsp;|&nbsp; Glasgow, Scotland, UK
+                </p>
+                <p>
+                    At <strong>WSC 2026</strong>, Dr. Andreas Strand and I presented work done at FFI on using simulations to underpin agentic AI to generate COAs. Any number of off-the-shelf LLMs will generate a very plausible, and typically doctrine-compliant, plan in a matter of seconds. However, none of these models have any appreciation of how events may physically unfold, or how an opponent is likely to react.
+                </p>
+                <p>
+                    We have therefore developed a suite of agents following key stages of the Norwegian Army planning procedure, each supported by relevant doctrine and other information, including maps, using <strong>HybridRAG</strong>. A neural network model of the battlespace is used to assess likely effects of individual actions and cull unsuitable options at each stage. Remaining options are then run through the detailed simulation <strong>SWAP/VR-Forces</strong>, using <strong>C2SIM</strong> as interface. Results, such as losses incurred, time taken and ammunition expended, feed back to the agents, allowing further iterations on the COA and continued training of the world model.
+                </p>
+                <p>
+                    The whole process has been developed with, and trialled by, staff at Hærens våpenskole, and is intended to greatly speed up production of a range of viable options to the decision taker, who retains overall responsibility.
+                </p>
+                <div class="btn-group">
+                    <a href="https://meetings.informs.org/wordpress/wsc2026/" target="_blank" class="btn-rounded">Conference Website</a>
+                </div>
+            </div>
+            <div class="research-image">
+                <img src="media/andres_markus.jpeg" alt="Dr. Andreas Strand and Dr. Markus Buchholz at WSC 2026" style="width: 100%; height: auto; border-radius: 8px;">
+            </div>
         </div>
 
         <!-- Data Driven Defense Workshop 2026 -->
@@ -478,6 +512,7 @@
     </div>
     <nav class="toc-nav" id="toc-nav">
         <div class="toc-title">On This Page</div>
+        <a href="#research-wsc2026" data-target="research-wsc2026">WSC 2026 (Glasgow)</a>
         <a href="#research-0" data-target="research-0">Data Driven Defense Workshop</a>
         <a href="#research-1" data-target="research-1">AQ²UASIM v2 (IROS 2026)</a>
         <a href="#research-2" data-target="research-2">FFI Seminar (Battle-Near ICT)</a>
